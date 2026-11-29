@@ -309,7 +309,7 @@ if (contactForm) {
   const reset = () => setTimeout(() => {
     submitBtn.disabled = false;
     submitBtn.classList.remove('is-success', 'is-error');
-    btnText.textContent = 'Trimite Mesajul';
+    btnText.textContent = 'Trimite mesajul';
   }, 3000);
 
   contactForm.addEventListener('submit', (e) => {
@@ -337,7 +337,7 @@ if (contactForm) {
     };
 
     emailjs.send(MAIL_CONFIG.MAIL_SERVICE, MAIL_CONFIG.MAIL_TEMPLATE, formData).then(() => {
-      btnText.textContent = 'Mesaj Trimis!';
+      btnText.textContent = 'Mesaj trimis!';
       submitBtn.classList.add('is-success');
       contactForm.reset();
       reset();
@@ -346,7 +346,7 @@ if (contactForm) {
       // arătăm și răspunsul EmailJS, ca să se vadă ce trebuie reparat în cont
       const why = error && (error.text || error.message) ? ` (${error.status || ''} ${error.text || error.message})` : '';
       formMessage.textContent = `Mesajul nu a putut fi trimis${why}. Scrie-mi direct la vladulescuandrei6@gmail.com sau sună la +40 762 309 113.`;
-      btnText.textContent = 'Eroare! Reîncearcă';
+      btnText.textContent = 'Eroare, reîncearcă';
       submitBtn.classList.add('is-error');
       reset();
     });
