@@ -962,3 +962,8 @@ h1, h2, h3, h4, .quote { font-variant-numeric: lining-nums; }
 /* Homepage: când sunt doar 2 filme, ocupă toată lățimea, fără coloană goală pe ecrane mari */
 .works:has(> .work:nth-child(2):last-child) { grid-template-columns: repeat(2, minmax(0, 1fr)); }
 @media (max-width: 640px) { .works:has(> .work:nth-child(2):last-child) { grid-template-columns: 1fr; } }
+
+/* Rândul „Ce filmez” pe telefoane înguste (360px): spațiere mai mică, ca „Majorate” să nu iasă din ecran */
+@media (max-width: 640px) {
+  .venues.is-regions li { font-size: clamp(0.7rem, 3.3vw, 0.8rem); letter-spacing: 0.1em; }
+}
