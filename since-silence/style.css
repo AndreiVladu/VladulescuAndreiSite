@@ -52,11 +52,11 @@
 /* Semnătura scrisă de mână (Andrei Cristian) în locul textului „Andrei”.
    Imaginea e folosită ca mască, așa că ia culoarea accentului (--lime) a site-ului. */
 .signature.ss-sign {
-  display: inline-block; width: clamp(10rem, 28vw, 15rem); aspect-ratio: 886 / 448;
+  display: inline-block; width: clamp(12rem, 32vw, 19rem); aspect-ratio: 886 / 448;
   background-color: var(--lime); color: transparent; font-size: 0; line-height: 0;
   transform: none; text-shadow: none;
-  -webkit-mask: url(/since-silence/img/semnatura-andrei-cristian.webp) center / contain no-repeat;
-          mask: url(/since-silence/img/semnatura-andrei-cristian.webp) center / contain no-repeat;
+  -webkit-mask: url(/since-silence/img/semnatura-andrei-cristian.webp?v=2) center / contain no-repeat;
+          mask: url(/since-silence/img/semnatura-andrei-cristian.webp?v=2) center / contain no-repeat;
 }
 .ss-maker .signature.ss-sign { display: block; margin-top: 1.5rem; }
-.footer .signature.ss-sign { width: clamp(9rem, 24vw, 13rem); }
+.footer .signature.ss-sign { width: clamp(10rem, 26vw, 16rem); }
