@@ -1,0 +1,375 @@
+<!DOCTYPE html>
+<html lang="ro">
+<head>
+  <meta charset="UTF-8">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self'; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com; font-src 'self' https://fonts.gstatic.com; img-src 'self' data: https://poze.b-cdn.net; media-src 'self' https://poze.b-cdn.net; frame-src https://player.mediadelivery.net; connect-src 'self' https://api.emailjs.com; object-src 'none'; base-uri 'self'; form-action 'self'">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Since Silence | Sincronizare automată audio-video pentru nunți</title>
+  <meta name="robots" content="noindex">
+  <meta name="description" content="Since Silence sincronizează automat o zi întreagă de nuntă: camere, recordere și lavaliere, apoi exportă direct în Premiere Pro și DaVinci Resolve. Creat de un videograf de nunți.">
+  <link rel="canonical" href="https://andreivladulescu.ro/since-silence/">
+  <meta name="theme-color" content="#0b0b0b">
+  <meta name="msapplication-TileColor" content="#0b0b0b">
+  <meta property="og:type" content="website">
+  <meta property="og:locale" content="ro_RO">
+  <meta property="og:site_name" content="Andrei Vlădulescu">
+  <meta property="og:title" content="Since Silence | Sincronizare automată pentru nunți">
+  <meta property="og:description" content="O zi întreagă de nuntă sincronizată automat și exportată în Premiere Pro sau DaVinci Resolve.">
+  <meta property="og:url" content="https://andreivladulescu.ro/since-silence/">
+  <meta property="og:image" content="https://andreivladulescu.ro/since-silence/img/since-silence-app-1440.webp">
+  <meta property="og:image:alt" content="Interfața aplicației Since Silence">
+  <meta name="twitter:card" content="summary_large_image">
+
+  <link rel="icon" href="/favicon.ico" sizes="any">
+  <link rel="icon" type="image/svg+xml" href="/favicon.svg">
+  <link rel="icon" type="image/png" sizes="32x32" href="/favicon-32x32.png">
+  <link rel="icon" type="image/png" sizes="48x48" href="/favicon-48x48.png">
+  <link rel="icon" type="image/png" sizes="96x96" href="/favicon-96x96.png">
+  <link rel="icon" type="image/png" sizes="192x192" href="/favicon-192x192.png">
+  <link rel="apple-touch-icon" sizes="180x180" href="/apple-touch-icon.png">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;1,400;1,500&family=Inter:wght@400;500&family=Herr+Von+Muellerhoff&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="/style.css?v=20261129a">
+  <link rel="stylesheet" href="/since-silence/style.css?v=1">
+</head>
+<body>
+  <a class="skip-link" href="#main">Sari la conținut</a>
+
+  <!-- Navigație -->
+  <header class="header" id="nav">
+    <div class="wrap">
+      <div class="header-bar">
+        <div class="brand">
+          <button type="button" class="avatar" id="profileBtn" aria-label="Despre Andrei" aria-controls="profile" aria-expanded="false" aria-haspopup="dialog"><img src="/img/avatar-andrei.webp" alt="" decoding="async"></button>
+          <a href="/" class="brand-name"><strong>Andrei Vlădulescu</strong><span>Videograf de <b>nuntă</b></span></a>
+        </div>
+        <nav class="nav-links" aria-label="Principal">
+          <a href="/" class="nav-link">Home</a>
+          <a href="/portofoliu" class="nav-link">Portofoliu</a>
+          <a href="/despre" class="nav-link">Despre</a>
+          <a href="/recenzii" class="nav-link">Recenzii</a>
+          <a href="/contact" class="nav-link">Contact</a>
+          <a href="/fq" class="nav-link">F&amp;Q</a>
+        </nav>
+        <a href="/contact" class="mail-btn" aria-label="Scrie-mi"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="M3 7l9 6 9-6"/></svg></a>
+        <button class="menu-btn" id="menuBtn" aria-label="Deschide meniul" aria-controls="menu" aria-expanded="false">
+          <span></span><span></span>
+        </button>
+      </div>
+      <div class="profile" id="profile" role="dialog" aria-label="Despre Andrei Vlădulescu" hidden>
+        <div class="profile-head">
+          <div class="profile-photo"><img src="/img/avatar-andrei.webp" alt="Andrei Vlădulescu" loading="lazy" decoding="async"></div>
+          <div>
+            <strong>Andrei Vlădulescu</strong>
+            <span>Videograf de <b>nuntă</b> · Târgu-Jiu</span>
+            <em><i aria-hidden="true"></i>Filmez în toată țara</em>
+          </div>
+        </div>
+        <p class="profile-text">Filmez nunți, cununii, botezuri și majorate în Gorj și în toată țara. Scrie-mi data și locația și îți spun dacă sunt liber.</p>
+        <div class="profile-social">
+          <a href="https://www.instagram.com/andrei.vladulescu/" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r="1" fill="currentColor" stroke="none"/></svg><span>Instagram</span></a>
+          <a href="https://www.facebook.com/vladulescu.andrei.52" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M13.5 21v-7.5h2.6l.4-3h-3V8.6c0-.9.3-1.5 1.5-1.5h1.6V4.4c-.3 0-1.2-.1-2.3-.1-2.3 0-3.8 1.4-3.8 3.9v2.3H7.9v3h2.6V21h3z"/></svg><span>Facebook</span></a>
+          <a href="https://www.youtube.com/@vladulescuandrei4367" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M21.6 7.2a2.5 2.5 0 0 0-1.8-1.8C18.2 5 12 5 12 5s-6.2 0-7.8.4A2.5 2.5 0 0 0 2.4 7.2 26 26 0 0 0 2 12a26 26 0 0 0 .4 4.8 2.5 2.5 0 0 0 1.8 1.8C5.8 19 12 19 12 19s6.2 0 7.8-.4a2.5 2.5 0 0 0 1.8-1.8A26 26 0 0 0 22 12a26 26 0 0 0-.4-4.8zM10 15V9l5.2 3L10 15z"/></svg><span>YouTube</span></a>
+          <a href="https://www.fotografi-cameramani.ro/vladulescu-andrei-cristian_8630" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M3 8.5A1.5 1.5 0 0 1 4.5 7h2.3l1.4-2h7.6l1.4 2h2.3A1.5 1.5 0 0 1 21 8.5v9a1.5 1.5 0 0 1-1.5 1.5h-15A1.5 1.5 0 0 1 3 17.5z"/><circle cx="12" cy="13" r="3.5"/></svg><span>Fotografi-Cameramani</span></a>
+        </div>
+        <div class="profile-contact">
+          <a href="tel:+40762309113"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1 1 .4 1.9.7 2.8a2 2 0 0 1-.5 2.1L8 9.9a16 16 0 0 0 6 6l1.3-1.3a2 2 0 0 1 2.1-.4c.9.3 1.8.6 2.8.7a2 2 0 0 1 1.7 2z"/></svg>0762 309 113</a>
+          <a href="mailto:vladulescuandrei6@gmail.com"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="M3 7l9 6 9-6"/></svg>Email</a>
+        </div>
+        <a href="/despre" class="profile-more">Povestea mea <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M7 17L17 7M8 7h9v9"/></svg></a>
+      </div>
+    </div>
+  </header>
+
+  <!-- Meniu mobil -->
+  <nav class="menu" id="menu" aria-label="Meniu mobil">
+    <a href="/" class="menu-link"><small>01</small>Home</a>
+    <a href="/portofoliu" class="menu-link"><small>02</small>Portofoliu</a>
+    <a href="/despre" class="menu-link"><small>03</small>Despre</a>
+    <a href="/recenzii" class="menu-link"><small>04</small>Recenzii</a>
+    <a href="/contact" class="menu-link"><small>05</small>Contact</a>
+    <a href="/fq" class="menu-link"><small>06</small>F&amp;Q</a>
+    <p class="menu-foot">+40 762 309 113<br>vladulescuandrei6@gmail.com</p>
+  </nav>
+
+    <main id="main">
+    <section class="stage stage-page">
+      <div class="flutes">
+        <div class="flutes-light" aria-hidden="true"></div>
+        <div class="wrap stage-copy hero page-hero ss-hero">
+          <span class="pill-label fade-in"><span class="dot"></span>Aplicație pentru videografi · beta</span>
+          <img class="ss-app-icon fade-in" src="/since-silence/img/since-silence-icon.webp" alt="" width="96" height="96" decoding="async">
+          <h1 class="h-big"><span class="line"><span>Since Silence</span></span></h1>
+          <p class="sub fade-in">O zi întreagă de nuntă sincronizată automat. Camere, recordere și lavaliere aliniate după sunet, apoi exportate direct în Premiere Pro sau DaVinci Resolve.</p>
+          <div class="ss-cta fade-in">
+            <a href="/contact" class="btn btn-lime">Vreau acces la beta</a>
+            <a href="#cum-functioneaza" class="btn btn-dark">Cum funcționează</a>
+          </div>
+          <p class="ss-note fade-in">Pentru macOS · Descărcarea și licențele se deschid la lansare.</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- Cum functioneaza -->
+    <section class="wrap" id="cum-functioneaza">
+      <div class="card is-plain">
+        <span class="kicker">Simplu</span>
+        <h2 class="h-big" style="margin-top:0.75rem" data-reveal>Trei pași, atât</h2>
+        <p class="sub" style="margin-top:1rem" data-reveal>Fără timecode, fără clapetă, fără aliniat clipuri de mână. Aplicația face partea repetitivă, iar tu montezi.</p>
+        <ol class="steps ss-steps" data-stagger>
+          <li class="step"><b>1</b><h3>Alegi folderul nunții</h3><p>Fiecare subfolder devine un aparat: camere, dronă, recordere, lavaliere. Folderele de export și proiecte sunt sărite.</p></li>
+          <li class="step"><b>2</b><h3>Sincronizezi</h3><p>Un singur buton. Primești un timeline cu verde pentru ce e sigur, galben pentru ce trebuie verificat și roșu pentru ce nu are pereche.</p></li>
+          <li class="step"><b>3</b><h3>Exportezi</h3><p>Alegi editorul. Timeline-urile apar gata organizate: ziua completă, doar momentele sincronizate și momentele multicam.</p></li>
+        </ol>
+      </div>
+    </section>
+
+    <!-- Motorul -->
+    <section class="wrap">
+      <div class="card">
+        <span class="kicker">Motorul de sincronizare</span>
+        <h2 class="h-big" style="margin-top:0.75rem" data-reveal>Gândit pentru ce se întâmplă la o nuntă reală</h2>
+        <div class="ss-grid" data-stagger>
+          <article class="ss-feat" data-reveal style="--d:0">
+            <span class="ss-ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 12h2M7 8v8M11 5v14M15 9v6M19 11v2M21 12h0"/></svg></span>
+            <h3>Construit pentru nunți lungi</h3>
+            <p>Recordere de câte 2 ore, sute de clipuri scurte, fișiere împărțite în bucăți: totul într-o singură sincronizare, nu clip cu clip.</p>
+          </article>
+          <article class="ss-feat" data-reveal style="--d:1">
+            <span class="ss-ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg></span>
+            <h3>Ceasul camerei verifică sunetul</h3>
+            <p>Muzica de la petrecere se repetă și poate păcăli orice potrivire după undă. Fiecare potrivire e verificată și cu ora camerei, iar cele care nu se leagă sunt aruncate.</p>
+          </article>
+          <article class="ss-feat" data-reveal style="--d:2">
+            <span class="ss-ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 17c4 0 4-10 8-10s4 10 8 10"/><path d="M4 7h4M16 17h4"/></svg></span>
+            <h3>Drift măsurat pe aparat</h3>
+            <p>Driftul se măsoară precis, pe forma de undă, la începutul și la sfârșitul clipurilor lungi, și se calculează o singură valoare pentru fiecare recorder.</p>
+          </article>
+          <article class="ss-feat" data-reveal style="--d:3">
+            <span class="ss-ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M13 3L5 13h6l-1 8 8-10h-6l1-8z"/></svg></span>
+            <h3>Resincronizare în secunde</h3>
+            <p>Analiza și potrivirile se păstrează. Prima sincronizare durează câteva minute, iar orice resincronizare ulterioară durează secunde.</p>
+          </article>
+          <article class="ss-feat" data-reveal style="--d:4">
+            <span class="ss-ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="5" width="7" height="5" rx="1"/><rect x="14" y="5" width="7" height="5" rx="1"/><rect x="8" y="14" width="8" height="5" rx="1" stroke-dasharray="2 2"/></svg></span>
+            <h3>Nimic aruncat la final</h3>
+            <p>Clipurile fără pereche nu sunt înșirate la capătul timeline-ului: sunt puse la ora lor, după ceasul camerei, și marcate separat.</p>
+          </article>
+          <article class="ss-feat" data-reveal style="--d:5">
+            <span class="ss-ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="9" y="3" width="6" height="11" rx="3"/><path d="M5 11a7 7 0 0 0 14 0M12 18v3"/></svg></span>
+            <h3>Recordere reale, probleme reale</h3>
+            <p>Microfoane în antifază, fișiere decodate fără oră, Zoom-uri care împart înregistrarea în bucăți: le recunoaște și le tratează automat.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Interfata -->
+    <section class="wrap">
+      <div class="card ss-shot-card">
+        <div class="ss-shot-text">
+          <span class="kicker">Interfața</span>
+          <h2 class="h-big" style="margin-top:0.75rem" data-reveal>Vezi toată ziua dintr-o privire</h2>
+          <p class="sub" data-reveal>Fiecare aparat pe pista lui, ora din zi pe riglă, culori clare pentru rezultat. Un click pe orice clip arată cu ce s-a potrivit și te lasă să-l corectezi.</p>
+        </div>
+        <figure class="ss-shot" data-reveal>
+          <img src="/since-silence/img/since-silence-app-1440.webp" srcset="/since-silence/img/since-silence-app-900.webp 900w, /since-silence/img/since-silence-app-1440.webp 1440w" sizes="(max-width: 900px) 100vw, 60vw" width="1440" height="860" alt="Interfața Since Silence: aparatele în stânga, timeline-ul sincronizat cu clipurile colorate după rezultat" loading="lazy" decoding="async">
+          <figcaption>Versiune beta: aspectul se va schimba până la lansare.</figcaption>
+        </figure>
+      </div>
+    </section>
+
+    <!-- Functii suplimentare -->
+    <section class="wrap">
+      <div class="card is-plain">
+        <span class="kicker">Mai mult</span>
+        <h2 class="h-big" style="margin-top:0.75rem" data-reveal>Funcții care îți scurtează montajul</h2>
+        <div class="ss-grid" data-stagger>
+          <article class="ss-feat" data-reveal style="--d:0">
+            <span class="ss-ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M14.7 6.3a4 4 0 0 0-5.4 5.4L3 18l3 3 6.3-6.3a4 4 0 0 0 5.4-5.4l-2.5 2.5-2.4-.6-.6-2.4z"/></svg></span>
+            <h3>Corectare cu un click</h3>
+            <p>Dai click pe un clip pus greșit și marchezi potrivirea ca greșită. Aplicația resincronizează singură, fără ea.</p>
+          </article>
+          <article class="ss-feat" data-reveal style="--d:1">
+            <span class="ss-ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 6h16M4 12h10M4 18h6"/></svg></span>
+            <h3>Precizie și strictețe</h3>
+            <p>Alegi cât de larg caută și cât de sigură trebuie să fie o potrivire. Poți compara și etapele intermediare ale sincronizării.</p>
+          </article>
+          <article class="ss-feat" data-reveal style="--d:2">
+            <span class="ss-ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="4" width="8" height="7" rx="1"/><rect x="13" y="4" width="8" height="7" rx="1"/><rect x="3" y="13" width="18" height="7" rx="1"/></svg></span>
+            <h3>Momente multicam</h3>
+            <p>Momentele filmate din mai multe unghiuri ies ca secvențe separate, gata de tăiat între camere.</p>
+          </article>
+          <article class="ss-feat" data-reveal style="--d:3">
+            <span class="ss-ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3v12M7 8l5-5 5 5"/><path d="M5 15v4a2 2 0 0 0 2 2h10a2 2 0 0 0 2-2v-4"/></svg></span>
+            <h3>Export pentru editorul tău</h3>
+            <p>Alegi Premiere Pro sau DaVinci Resolve și primești exact ce îți trebuie, cu instrucțiuni pentru editorul ales.</p>
+          </article>
+          <article class="ss-feat" data-reveal style="--d:4">
+            <span class="ss-ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 12l2 2 4-4"/><circle cx="12" cy="12" r="9"/></svg></span>
+            <h3>Verificare la instalare</h3>
+            <p>Aplicația îți spune de la prima pornire dacă îi lipsește ceva și cum se rezolvă.</p>
+          </article>
+          <article class="ss-feat" data-reveal style="--d:5">
+            <span class="ss-ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 8a6 6 0 0 1 12 0c0 7 3 8 3 8H3s3-1 3-8"/><path d="M10 20a2 2 0 0 0 4 0"/></svg></span>
+            <h3>Lucrează cât faci altceva</h3>
+            <p>Primești o notificare când sincronizarea e gata, iar scurtăturile de tastatură te scutesc de click-uri.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Compatibilitate -->
+    <section class="wrap">
+      <div class="card">
+        <span class="kicker">Compatibilitate</span>
+        <h2 class="h-big" style="margin-top:0.75rem" data-reveal>Lucrează cu editorul tău</h2>
+        <ul class="ss-compat" data-stagger>
+          <li><strong>Adobe Premiere Pro</strong><span>XML · toate timeline-urile într-un singur import</span><em class="ok">Disponibil</em></li>
+          <li><strong>DaVinci Resolve</strong><span>Script în meniul Workspace · merge și pe varianta gratuită</span><em class="ok">Disponibil</em></li>
+          <li><strong>Final Cut Pro</strong><span>FCPXML</span><em>În lucru</em></li>
+          <li><strong>macOS</strong><span>Mac cu Apple Silicon sau Intel</span><em class="ok">Disponibil</em></li>
+          <li><strong>Windows</strong><span>După lansare</span><em>Planificat</em></li>
+        </ul>
+      </div>
+    </section>
+
+    <!-- Creat de un videograf -->
+    <section class="wrap">
+      <div class="card ss-maker">
+        <img src="/img/andrei-700.webp" width="700" height="875" alt="Andrei Vlădulescu, videograf de nunți din Târgu-Jiu" loading="lazy" decoding="async">
+        <div>
+          <span class="kicker">De la un videograf, pentru videografi</span>
+          <h2 class="h-big" style="margin-top:0.75rem" data-reveal>Am făcut-o pentru nunțile mele</h2>
+          <p class="sub" data-reveal>Sunt videograf de nunți în Gorj. După fiecare nuntă pierdeam ore întregi aliniind de mână zeci de clipuri cu recorderele, iar uneltele existente se încurcau exact unde era mai greu: seara, la muzică, sau pe fișiere de câte două ore.</p>
+          <p class="sub" data-reveal>Since Silence e unealta pe care mi-o doream. O testez pe nunțile mele înainte de fiecare versiune.</p>
+          <span class="signature" aria-hidden="true">Andrei</span>
+        </div>
+      </div>
+    </section>
+
+    <!-- Licenta -->
+    <section class="wrap">
+      <div class="card is-plain">
+        <span class="kicker">Licență</span>
+        <h2 class="h-big" style="margin-top:0.75rem" data-reveal>Corect și simplu</h2>
+        <div class="ss-lic" data-stagger>
+          <div class="ss-lic-item"><b>Perioadă de test</b><p>Încerci aplicația complet funcțională înainte să plătești.</p></div>
+          <div class="ss-lic-item"><b>Cheie pe email</b><p>După cumpărare primești automat cheia de licență și factura.</p></div>
+          <div class="ss-lic-item"><b>Actualizări</b><p>Aplicația te anunță când apare o versiune nouă.</p></div>
+          <div class="ss-lic-item"><b>Totul local</b><p>Materialele tale nu pleacă de pe calculator. Internetul e necesar doar la activare.</p></div>
+        </div>
+        <p class="ss-note">Prețurile se anunță la lansare. Cei de pe lista beta primesc un preț redus.</p>
+      </div>
+    </section>
+
+    <!-- Intrebari -->
+    <section class="wrap">
+      <div class="card">
+        <div class="faq-cat" data-reveal>
+          <div class="faq-cat-head"><span>?</span><h2>Întrebări frecvente</h2></div>
+          <div class="faq-list">
+          <div class="faq-item is-open">
+            <button class="faq-q" type="button" aria-expanded="true">
+              <span>Cu ce editoare funcționează?</span>
+              <span class="faq-icon" aria-hidden="true"></span>
+            </button>
+            <div class="faq-a"><div><p>Cu Adobe Premiere Pro (import de fișier XML) și cu DaVinci Resolve, inclusiv varianta gratuită, printr-un script care construiește timeline-urile direct în proiect. Exportul pentru Final Cut Pro este în lucru.</p></div></div>
+          </div>
+          <div class="faq-item">
+            <button class="faq-q" type="button" aria-expanded="false">
+              <span>Am nevoie de timecode sincronizat între aparate?</span>
+              <span class="faq-icon" aria-hidden="true"></span>
+            </button>
+            <div class="faq-a"><div><p>Nu. Sincronizarea se face după sunet. Ora din clipuri e folosită doar ca verificare, iar dacă un aparat are ora greșită, aplicația ține cont de asta.</p></div></div>
+          </div>
+          <div class="faq-item">
+            <button class="faq-q" type="button" aria-expanded="false">
+              <span>Ce aparate pot folosi?</span>
+              <span class="faq-icon" aria-hidden="true"></span>
+            </button>
+            <div class="faq-a"><div><p>Orice cameră care înregistrează sunet și orice recorder sau lavalieră care scrie fișiere audio obișnuite (WAV, MP3 etc.). Fiecare folder e tratat ca un aparat.</p></div></div>
+          </div>
+          <div class="faq-item">
+            <button class="faq-q" type="button" aria-expanded="false">
+              <span>Cât durează o sincronizare?</span>
+              <span class="faq-icon" aria-hidden="true"></span>
+            </button>
+            <div class="faq-a"><div><p>Depinde de cât material ai. O nuntă întreagă, cu peste 500 de clipuri și aproximativ 30 de ore de sunet, a durat în jur de 7 minute prima dată și aproximativ 15 secunde la resincronizare.</p></div></div>
+          </div>
+          <div class="faq-item">
+            <button class="faq-q" type="button" aria-expanded="false">
+              <span>Funcționează fără internet?</span>
+              <span class="faq-icon" aria-hidden="true"></span>
+            </button>
+            <div class="faq-a"><div><p>Da. Sincronizarea se face integral pe calculatorul tău, iar materialele nu sunt urcate nicăieri.</p></div></div>
+          </div>
+          <div class="faq-item">
+            <button class="faq-q" type="button" aria-expanded="false">
+              <span>Ce fac dacă un clip e pus greșit?</span>
+              <span class="faq-icon" aria-hidden="true"></span>
+            </button>
+            <div class="faq-a"><div><p>Dai click pe el în aplicație și marchezi potrivirea greșită sau scoți clipul din sincronizare. Aplicația resincronizează în câteva secunde.</p></div></div>
+          </div>
+          <div class="faq-item">
+            <button class="faq-q" type="button" aria-expanded="false">
+              <span>Pe ce sisteme merge?</span>
+              <span class="faq-icon" aria-hidden="true"></span>
+            </button>
+            <div class="faq-a"><div><p>Momentan pe macOS. Versiunea pentru Windows este planificată după lansare.</p></div></div>
+          </div>
+          <div class="faq-item">
+            <button class="faq-q" type="button" aria-expanded="false">
+              <span>Cum primesc licența?</span>
+              <span class="faq-icon" aria-hidden="true"></span>
+            </button>
+            <div class="faq-a"><div><p>După cumpărare primești automat pe email cheia de licență, pe care o introduci în aplicație. Detaliile de preț se anunță la lansare.</p></div></div>
+          </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- CTA -->
+    <section class="wrap">
+      <div class="card cta" data-reveal>
+        <span class="signature">Andrei</span>
+        <h2 class="h-big">Vrei să o încerci înaintea tuturor?</h2>
+        <p class="sub">Caut câțiva videografi care să o testeze pe nunțile lor. Scrie-mi și te trec pe lista beta.</p>
+        <a href="/contact" class="btn btn-lime">Vreau acces la beta</a>
+      </div>
+    </section>
+  </main>
+
+  <!-- Footer -->
+  <footer class="footer">
+    <span class="signature" aria-hidden="true">Andrei</span>
+    <nav class="footer-links" aria-label="Pagini">
+      <a href="/">Home</a>
+      <a href="/portofoliu">Portofoliu</a>
+      <a href="/despre">Despre</a>
+      <a href="/fq">F&amp;Q</a>
+      <a href="/recenzii">Recenzii</a>
+      <a href="/contact">Contact</a>
+    </nav>
+    <div class="footer-links">
+      <a href="https://www.instagram.com/andrei.vladulescu/" target="_blank" rel="noopener">Instagram</a>
+      <a href="https://www.facebook.com/vladulescu.andrei.52" target="_blank" rel="noopener">Facebook</a>
+      <a href="https://www.youtube.com/@vladulescuandrei4367" target="_blank" rel="noopener">YouTube</a>
+      <a href="https://www.fotografi-cameramani.ro/vladulescu-andrei-cristian_8630" target="_blank" rel="noopener">Fotografi-Cameramani</a>
+    </div>
+    <p class="footer-small"><a href="tel:+40762309113">+40 762 309 113</a> · <a href="mailto:vladulescuandrei6@gmail.com">vladulescuandrei6@gmail.com</a></p>
+    <p class="footer-small">© <span id="currentYear">2026</span> Andrei Vlădulescu · Filmat cu drag din <b>Târgu-Jiu</b></p>
+  </footer>
+
+  <!-- Bara de jos -->
+  <a href="/contact" class="dock" id="dock">
+    <p><b>Vrei să testezi Since Silence?</b>Scrie-mi și te trec pe lista beta</p>
+    <i><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M7 17L17 7M8 7h9v9"/></svg></i>
+  </a>
+  <script src="/vendor/motion.min.js?v=20261020g"></script>
+  <script src="/anim.js?v=20261030r"></script>
+  <script src="/site.js?v=20261129a"></script>
+</body>
+</html>
