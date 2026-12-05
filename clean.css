@@ -369,3 +369,55 @@ main:has(.is-editorial) { gap: clamp(2.5rem, 5vw, 4rem); }
 .is-editorial .work-foot { display: none; }
 /* filtrele fără cifrele mici de lângă nume */
 .filter sup { display: none; }
+
+/* ---------- Portofoliu: început scurt, în stilul titlurilor de pagină Apple ----------
+   Doar pe pagina cu grila .is-editorial. Un singur rând de titlu: „Portofoliu.” negru, continuarea în gri.
+   Fără „6 filme” și fără subtitlu; filtrele ca text simplu, ca primul film să se vadă din primul ecran pe telefon. */
+body:has(.is-editorial) .stage-page .flutes { padding: clamp(1.5rem, 4vw, 3.5rem) 0 0; }
+body:has(.is-editorial) .page-hero { text-align: left; display: flex; flex-wrap: wrap; align-items: flex-end; justify-content: space-between; gap: 0.75rem 2rem; }
+body:has(.is-editorial) .page-hero .pill-label,
+body:has(.is-editorial) .page-hero .sub { display: none; }
+body:has(.is-editorial) .page-hero h1 { margin: 0; max-width: 18ch; font-size: clamp(2rem, 4.6vw, 3.25rem); font-weight: 600; letter-spacing: -0.03em; line-height: 1.08; }
+body:has(.is-editorial) .page-hero .filters { margin: 0; justify-content: flex-start; gap: 0 1.4rem; }
+body:has(.is-editorial) .filter, body:has(.is-editorial) .filter:hover {
+  background: none; padding: 0; min-height: 44px; border-radius: 0; color: var(--muted); font-size: 1rem; transition: color 0.2s;
+}
+body:has(.is-editorial) .filter:hover { color: var(--text); }
+body:has(.is-editorial) .filter[aria-pressed='true'] { background: none; color: var(--text); font-weight: 600; }
+body:has(.is-editorial) main { gap: clamp(1rem, 3vw, 2.5rem); }
+/* titlurile filmelor: sans semibold, ca restul site-ului */
+.is-editorial .work-title, .is-editorial .work:first-child .work-title { font-family: var(--font-display); font-weight: 600; letter-spacing: -0.02em; line-height: 1.15; font-size: clamp(1.25rem, 2vw, 1.6rem); }
+.is-editorial .work:first-child .work-title { font-size: clamp(1.5rem, 2.8vw, 2.1rem); }
+.is-editorial .work-cat { margin-top: 0.2rem; font-size: 1rem; }
+@media (max-width: 640px) {
+  body:has(.is-editorial) .page-hero { flex-direction: column; align-items: flex-start; gap: 0.5rem; }
+}
+
+/* ---------- Portofoliu pe negru (ca paginile de produs întunecate de la Apple) ----------
+   Doar pe pagina cu grila .is-editorial; restul site-ului rămâne alb.
+   Ca să revii la alb pe Portofoliu: șterge blocul acesta. */
+html:has(.is-editorial), body:has(.is-editorial) {
+  --bg: #000000; --tile: #161617; --text: #f5f5f7; --muted: #86868b; --dim: #6e6e73;
+  --line: rgba(255, 255, 255, 0.1); --line-2: rgba(255, 255, 255, 0.16);
+  background: #000; color: var(--text);
+}
+body:has(.is-editorial) ::selection { background: #f5f5f7; color: #000; }
+body:has(.is-editorial) .header { background: rgba(22, 22, 23, 0.8); border-bottom-color: rgba(255, 255, 255, 0.08); }
+body:has(.is-editorial).menu-open .header { background: #000; }
+body:has(.is-editorial) .brand .avatar { box-shadow: 0 0 0 1px rgba(255, 255, 255, 0.16); }
+body:has(.is-editorial) .mail-btn { background: #f5f5f7; color: #000; }
+body:has(.is-editorial) .mail-btn:hover { background: #fff; }
+body:has(.is-editorial) .menu-btn:active { background: rgba(255, 255, 255, 0.1); }
+body:has(.is-editorial) .menu, body:has(.is-editorial) .menu.is-open { background: #000; }
+body:has(.is-editorial) .profile { background: rgba(29, 29, 31, 0.95); border-color: rgba(255, 255, 255, 0.1); box-shadow: 0 20px 50px -12px rgba(0, 0, 0, 0.8); }
+body:has(.is-editorial) .profile::before { background: #1d1d1f; }
+body:has(.is-editorial) .profile-social a, body:has(.is-editorial) .profile-contact a, body:has(.is-editorial) .profile-head em { background: #2c2c2e; }
+body:has(.is-editorial) .profile-more { background: #f5f5f7; color: #000; }
+body:has(.is-editorial) .work-thumb { background: #1d1d1f; }
+body:has(.is-editorial) .footer { background: #161617; border-top-color: rgba(255, 255, 255, 0.08); }
+body:has(.is-editorial) .dock { background: rgba(29, 29, 31, 0.85); border-color: rgba(255, 255, 255, 0.1); box-shadow: 0 12px 40px -12px rgba(0, 0, 0, 0.9); }
+body:has(.is-editorial) .dock i { background: #f5f5f7; color: #000; }
+@media (prefers-reduced-transparency: reduce) {
+  body:has(.is-editorial) .header { background: #000; }
+  body:has(.is-editorial) .dock { background: #1d1d1f; }
+}
