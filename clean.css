@@ -392,3 +392,23 @@ body:has(.is-editorial) main { gap: clamp(1rem, 3vw, 2.5rem); }
 @media (max-width: 640px) {
   body:has(.is-editorial) .page-hero { flex-direction: column; align-items: flex-start; gap: 0.5rem; }
 }
+
+/* ---------- Home: doar cadrele, fără nume, tip sau locație sub filme ----------
+   Numele și locația rămân în aria-label și în textul alternativ al pozelor (SEO și cititoare de ecran). */
+.works.is-frames .work { display: block; padding: 0; background: none; border-radius: 0; overflow: visible; }
+.works.is-frames .work-head, .works.is-frames .work-foot { display: none; }
+.works.is-frames .work-thumb { border-radius: var(--r-xl); transform: none; }
+.hero-film figcaption > span:first-child { visibility: hidden; }
+.frame-band figcaption > span { display: none; }
+.frame-band figcaption { justify-content: flex-end; }
+/* play alb peste cadru, ca la Portofoliu */
+.works.is-frames .work-thumb::after {
+  content: ''; position: absolute; left: 50%; top: 50%; width: 64px; height: 64px; margin: -32px 0 0 -32px; border-radius: 50%;
+  background: rgba(255, 255, 255, 0.9) url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24'%3E%3Cpath d='M8 5v14l11-7z' fill='%231d1d1f'/%3E%3C/svg%3E") 55% 50% / 24px no-repeat;
+  opacity: 0; transform: scale(0.9); transition: opacity 0.3s var(--ease-out), transform 0.3s var(--ease-out);
+}
+.works.is-frames .work:hover .work-thumb::after, .works.is-frames .work:focus-visible .work-thumb::after { opacity: 1; transform: none; }
+@media (hover: none) { .works.is-frames .work-thumb::after { opacity: 1; transform: none; width: 52px; height: 52px; margin: -26px 0 0 -26px; background-size: 20px; } }
+
+/* ---------- Portofoliu: fără eticheta de tip („Nuntă”, „Cununie”) sub nume; filtrele merg în continuare ---------- */
+.is-editorial .work-cat { display: none; }
