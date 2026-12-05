@@ -393,29 +393,9 @@ body:has(.is-editorial) main { gap: clamp(1rem, 3vw, 2.5rem); }
   body:has(.is-editorial) .page-hero { flex-direction: column; align-items: flex-start; gap: 0.5rem; }
 }
 
-/* ---------- Home: doar cadrele, fără nume, tip sau locație sub filme ----------
-   Numele și locația rămân în aria-label și în textul alternativ al pozelor (SEO și cititoare de ecran). */
-.works.is-frames .work { display: block; padding: 0; background: none; border-radius: 0; overflow: visible; }
-.works.is-frames .work-head, .works.is-frames .work-foot { display: none; }
-.works.is-frames .work-thumb { border-radius: var(--r-xl); transform: none; }
-.hero-film figcaption > span:first-child { visibility: hidden; }
-.frame-band figcaption > span { display: none; }
-.frame-band figcaption { justify-content: flex-end; }
-/* play alb peste cadru, ca la Portofoliu */
-.works.is-frames .work-thumb::after {
-  content: ''; position: absolute; left: 50%; top: 50%; width: 64px; height: 64px; margin: -32px 0 0 -32px; border-radius: 50%;
-  background: rgba(255, 255, 255, 0.9) url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24'%3E%3Cpath d='M8 5v14l11-7z' fill='%231d1d1f'/%3E%3C/svg%3E") 55% 50% / 24px no-repeat;
-  opacity: 0; transform: scale(0.9); transition: opacity 0.3s var(--ease-out), transform 0.3s var(--ease-out);
-}
-.works.is-frames .work:hover .work-thumb::after, .works.is-frames .work:focus-visible .work-thumb::after { opacity: 1; transform: none; }
-@media (hover: none) { .works.is-frames .work-thumb::after { opacity: 1; transform: none; width: 52px; height: 52px; margin: -26px 0 0 -26px; background-size: 20px; } }
+/* ---------- Home: sub filme rămâne doar numele mirilor (fără „Nuntă” și fără locație) ---------- */
+.works:not(.is-editorial) .work-cat { display: none; }
+.works:not(.is-editorial) .work-foot > span:first-child { visibility: hidden; }
 
 /* ---------- Portofoliu: fără eticheta de tip („Nuntă”, „Cununie”) sub nume; filtrele merg în continuare ---------- */
 .is-editorial .work-cat { display: none; }
-/* Home: filmele de sub cel mare stau la aceeași distanță ca între ele, fără gol între secțiuni */
-main:has(.is-frames) .stage .flutes { padding-bottom: 0; }
-.stage + section:has(> .is-frames) { margin-top: calc(14px - var(--section)); }
-/* Home: recenzia Flaviei și a lui Robert între filmul lor și celelalte două */
-.quote-film .quote { font-size: clamp(1.4rem, 3.2vw, 2.2rem); }
-.stage + .quote-film { margin-top: calc(clamp(2.5rem, 6vw, 4rem) - var(--section)); }
-.quote-film + section:has(> .is-frames) { margin-top: calc(clamp(2.5rem, 6vw, 4rem) - var(--section)); }
