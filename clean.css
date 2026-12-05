@@ -370,24 +370,25 @@ main:has(.is-editorial) { gap: clamp(2.5rem, 5vw, 4rem); }
 /* filtrele fără cifrele mici de lângă nume */
 .filter sup { display: none; }
 
-/* ---------- Portofoliu: început scurt, editorial ----------
-   Doar pe pagina cu grila .is-editorial. Fără „6 filme” și fără subtitlu, titlul în serif ca filmele,
-   filtrele ca text simplu, aliniate la stânga, ca primul film să se vadă din primul ecran pe telefon.
-   Textul e într-un negru și gri calzi (nu reci), ca să se lege de cadrele din filme. */
-body:has(.is-editorial) { --text: #2a2724; --muted: #7a746c; }
-body:has(.is-editorial) .stage-page .flutes { padding: clamp(1.5rem, 4vw, 3rem) 0 0; }
-body:has(.is-editorial) .page-hero { text-align: left; display: flex; flex-wrap: wrap; align-items: baseline; justify-content: space-between; gap: 0.75rem 2rem; }
+/* ---------- Portofoliu: început scurt, în stilul titlurilor de pagină Apple ----------
+   Doar pe pagina cu grila .is-editorial. Un singur rând de titlu: „Portofoliu.” negru, continuarea în gri.
+   Fără „6 filme” și fără subtitlu; filtrele ca text simplu, ca primul film să se vadă din primul ecran pe telefon. */
+body:has(.is-editorial) .stage-page .flutes { padding: clamp(1.5rem, 4vw, 3.5rem) 0 0; }
+body:has(.is-editorial) .page-hero { text-align: left; display: flex; flex-wrap: wrap; align-items: flex-end; justify-content: space-between; gap: 0.75rem 2rem; }
 body:has(.is-editorial) .page-hero .pill-label,
 body:has(.is-editorial) .page-hero .sub { display: none; }
-body:has(.is-editorial) .page-hero h1 { margin: 0; font-family: 'Cormorant Garamond', Georgia, serif; font-weight: 500; letter-spacing: 0; font-size: clamp(2.4rem, 6vw, 3.6rem); line-height: 1; }
-body:has(.is-editorial) .page-hero .filters { margin: 0; justify-content: flex-start; gap: 0 1.25rem; }
+body:has(.is-editorial) .page-hero h1 { margin: 0; max-width: 18ch; font-size: clamp(2rem, 4.6vw, 3.25rem); font-weight: 600; letter-spacing: -0.03em; line-height: 1.08; }
+body:has(.is-editorial) .page-hero .filters { margin: 0; justify-content: flex-start; gap: 0 1.4rem; }
 body:has(.is-editorial) .filter, body:has(.is-editorial) .filter:hover {
-  background: none; padding: 0; min-height: 44px; border-radius: 0; color: var(--muted); font-size: 0.95rem;
-  transition: color 0.2s;
+  background: none; padding: 0; min-height: 44px; border-radius: 0; color: var(--muted); font-size: 1rem; transition: color 0.2s;
 }
 body:has(.is-editorial) .filter:hover { color: var(--text); }
-body:has(.is-editorial) .filter[aria-pressed='true'] { background: none; color: var(--text); text-decoration: underline; text-underline-offset: 0.45em; text-decoration-thickness: 1px; }
+body:has(.is-editorial) .filter[aria-pressed='true'] { background: none; color: var(--text); font-weight: 600; }
 body:has(.is-editorial) main { gap: clamp(1rem, 3vw, 2.5rem); }
+/* titlurile filmelor: sans semibold, ca restul site-ului */
+.is-editorial .work-title, .is-editorial .work:first-child .work-title { font-family: var(--font-display); font-weight: 600; letter-spacing: -0.02em; line-height: 1.15; font-size: clamp(1.25rem, 2vw, 1.6rem); }
+.is-editorial .work:first-child .work-title { font-size: clamp(1.5rem, 2.8vw, 2.1rem); }
+.is-editorial .work-cat { margin-top: 0.2rem; font-size: 1rem; }
 @media (max-width: 640px) {
-  body:has(.is-editorial) .page-hero { flex-direction: column; align-items: flex-start; gap: 0.25rem; }
+  body:has(.is-editorial) .page-hero { flex-direction: column; align-items: flex-start; gap: 0.5rem; }
 }
