@@ -415,3 +415,7 @@ body:has(.is-editorial) main { gap: clamp(1rem, 3vw, 2.5rem); }
 /* Home: filmele de sub cel mare stau la aceeași distanță ca între ele, fără gol între secțiuni */
 main:has(.is-frames) .stage .flutes { padding-bottom: 0; }
 .stage + section:has(> .is-frames) { margin-top: calc(14px - var(--section)); }
+/* Home: recenzia Flaviei și a lui Robert între filmul lor și celelalte două */
+.quote-film .quote { font-size: clamp(1.4rem, 3.2vw, 2.2rem); }
+.stage + .quote-film { margin-top: calc(clamp(2.5rem, 6vw, 4rem) - var(--section)); }
+.quote-film + section:has(> .is-frames) { margin-top: calc(clamp(2.5rem, 6vw, 4rem) - var(--section)); }
