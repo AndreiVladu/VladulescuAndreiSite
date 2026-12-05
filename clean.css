@@ -393,31 +393,64 @@ body:has(.is-editorial) main { gap: clamp(1rem, 3vw, 2.5rem); }
   body:has(.is-editorial) .page-hero { flex-direction: column; align-items: flex-start; gap: 0.5rem; }
 }
 
-/* ---------- Portofoliu pe negru (ca paginile de produs întunecate de la Apple) ----------
-   Doar pe pagina cu grila .is-editorial; restul site-ului rămâne alb.
-   Ca să revii la alb pe Portofoliu: șterge blocul acesta. */
-html:has(.is-editorial), body:has(.is-editorial) {
+/* ---------- Tot site-ul pe negru (ca paginile de produs întunecate de la Apple) ----------
+   Fonturile, spațierea și meniul rămân ca în tema clean; se schimbă doar culorile.
+   Ca să revii la varianta albă: șterge blocul acesta și blocul „Componente pe negru” de după el. */
+html, body {
   --bg: #000000; --tile: #161617; --text: #f5f5f7; --muted: #86868b; --dim: #6e6e73;
   --line: rgba(255, 255, 255, 0.1); --line-2: rgba(255, 255, 255, 0.16);
   background: #000; color: var(--text);
 }
-body:has(.is-editorial) ::selection { background: #f5f5f7; color: #000; }
-body:has(.is-editorial) .header { background: rgba(22, 22, 23, 0.8); border-bottom-color: rgba(255, 255, 255, 0.08); }
-body:has(.is-editorial).menu-open .header { background: #000; }
-body:has(.is-editorial) .brand .avatar { box-shadow: 0 0 0 1px rgba(255, 255, 255, 0.16); }
-body:has(.is-editorial) .mail-btn { background: #f5f5f7; color: #000; }
-body:has(.is-editorial) .mail-btn:hover { background: #fff; }
-body:has(.is-editorial) .menu-btn:active { background: rgba(255, 255, 255, 0.1); }
-body:has(.is-editorial) .menu, body:has(.is-editorial) .menu.is-open { background: #000; }
-body:has(.is-editorial) .profile { background: rgba(29, 29, 31, 0.95); border-color: rgba(255, 255, 255, 0.1); box-shadow: 0 20px 50px -12px rgba(0, 0, 0, 0.8); }
-body:has(.is-editorial) .profile::before { background: #1d1d1f; }
-body:has(.is-editorial) .profile-social a, body:has(.is-editorial) .profile-contact a, body:has(.is-editorial) .profile-head em { background: #2c2c2e; }
-body:has(.is-editorial) .profile-more { background: #f5f5f7; color: #000; }
-body:has(.is-editorial) .work-thumb { background: #1d1d1f; }
-body:has(.is-editorial) .footer { background: #161617; border-top-color: rgba(255, 255, 255, 0.08); }
-body:has(.is-editorial) .dock { background: rgba(29, 29, 31, 0.85); border-color: rgba(255, 255, 255, 0.1); box-shadow: 0 12px 40px -12px rgba(0, 0, 0, 0.9); }
-body:has(.is-editorial) .dock i { background: #f5f5f7; color: #000; }
+body ::selection { background: #f5f5f7; color: #000; }
+body .header { background: rgba(22, 22, 23, 0.8); border-bottom-color: rgba(255, 255, 255, 0.08); }
+body.menu-open .header { background: #000; }
+body .brand .avatar { box-shadow: 0 0 0 1px rgba(255, 255, 255, 0.16); }
+body .mail-btn { background: #f5f5f7; color: #000; }
+body .mail-btn:hover { background: #fff; }
+body .menu-btn:active { background: rgba(255, 255, 255, 0.1); }
+body .menu, body .menu.is-open { background: #000; }
+body .profile { background: rgba(29, 29, 31, 0.95); border-color: rgba(255, 255, 255, 0.1); box-shadow: 0 20px 50px -12px rgba(0, 0, 0, 0.8); }
+body .profile::before { background: #1d1d1f; }
+body .profile-social a, body .profile-contact a, body .profile-head em { background: #2c2c2e; }
+body .profile-more { background: #f5f5f7; color: #000; }
+body .work-thumb { background: #1d1d1f; }
+body .footer { background: #161617; border-top-color: rgba(255, 255, 255, 0.08); }
+body .dock { background: rgba(29, 29, 31, 0.85); border-color: rgba(255, 255, 255, 0.1); box-shadow: 0 12px 40px -12px rgba(0, 0, 0, 0.9); }
+body .dock i { background: #f5f5f7; color: #000; }
 @media (prefers-reduced-transparency: reduce) {
-  body:has(.is-editorial) .header { background: #000; }
-  body:has(.is-editorial) .dock { background: #1d1d1f; }
+  body .header { background: #000; }
+  body .dock { background: #1d1d1f; }
 }
+
+/* ---------- Componente pe negru ---------- */
+:root { --text: #f5f5f7; --muted: #86868b; --tile: #161617; }
+.btn { background: #2c2c2e; color: #f5f5f7; }
+.btn:hover { background: #3a3a3c; }
+.btn-lime, .btn-dark, .form .btn.is-success { background: #f5f5f7; color: #000; }
+.btn-lime:hover, .btn-dark:hover { background: #fff; }
+.pill-label .dot, .gear h3::before, .profile-head em i { background: #f5f5f7; }
+.badge { background: #2c2c2e; }
+.featured .badge, .step b, .tabs-pill, .filter[aria-pressed='true'], .faq-item.is-open .faq-icon { background: #f5f5f7; color: #000; }
+.tab[aria-selected='true'] { color: #000; }
+.price-card.featured { box-shadow: 0 0 0 2px #f5f5f7; }
+.filter, .tabs, .socials a { background: var(--tile); color: var(--text); }
+.filter:hover, .socials a:hover { background: #2c2c2e; }
+.faq-icon { background: #2c2c2e; }
+.faq-icon::before, .faq-icon::after { background: #f5f5f7; }
+.faq-item.is-open .faq-icon::before, .faq-item.is-open .faq-icon::after { background: #000; }
+.play-chip i { background: #f5f5f7; color: #000; }
+.tavatar, .is-3d .tavatar, .tool { background: #2c2c2e; color: var(--text); }
+.tnav, .is-3d .tnav, .is-3d .tnav:hover { background: rgba(44, 44, 46, 0.9); color: var(--text); }
+.tnav:hover, .is-3d .tnav:hover { background: #3a3a3c; }
+.tdots i { background: #3a3a3c; }
+.tdots i.on { background: #f5f5f7; }
+.venues.is-regions li + li::before { background: #48484a; }
+.portrait img { box-shadow: 0 0 0 1px rgba(255, 255, 255, 0.12), 0 30px 60px -30px #000; }
+.field input, .field textarea { background: #1d1d1f; border-color: #3a3a3c; color: var(--text); color-scheme: dark; }
+.ba, .work-thumb, .reel-card { background: #1d1d1f; }
+.motion .scrub .w { color: #3a3a3c; }
+.mail-btn { background: #f5f5f7; color: #000; }
+.mail-btn:hover { background: #fff; }
+.brand .avatar:hover, .brand .avatar[aria-expanded='true'] { box-shadow: 0 0 0 2px #f5f5f7; }
+.signature, .cta .signature, .footer .signature { color: var(--text); }
+::selection { background: #f5f5f7; color: #000; }
