@@ -365,3 +365,5 @@ main:has(.is-editorial) { gap: clamp(2.5rem, 5vw, 4rem); }
 .is-editorial .work:last-child:nth-child(even) { grid-column: 1 / -1; }
 .is-editorial .work:last-child:nth-child(even) .work-thumb { aspect-ratio: 21 / 9; }
 @media (max-width: 640px) { .is-editorial .work:last-child:nth-child(even) .work-thumb { aspect-ratio: 4 / 3; } }
+/* locația nu se mai afișează sub cadre (rămâne în pagina fiecărui film și în textul alternativ al pozelor) */
+.is-editorial .work-foot { display: none; }
