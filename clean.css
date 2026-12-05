@@ -412,3 +412,6 @@ body:has(.is-editorial) main { gap: clamp(1rem, 3vw, 2.5rem); }
 
 /* ---------- Portofoliu: fără eticheta de tip („Nuntă”, „Cununie”) sub nume; filtrele merg în continuare ---------- */
 .is-editorial .work-cat { display: none; }
+/* Home: filmele de sub cel mare stau la aceeași distanță ca între ele, fără gol între secțiuni */
+main:has(.is-frames) .stage .flutes { padding-bottom: 0; }
+.stage + section:has(> .is-frames) { margin-top: calc(14px - var(--section)); }
