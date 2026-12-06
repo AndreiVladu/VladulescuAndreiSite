@@ -399,3 +399,32 @@ body:has(.is-editorial) main { gap: clamp(1rem, 3vw, 2.5rem); }
 
 /* ---------- Portofoliu: fără eticheta de tip („Nuntă”, „Cununie”) sub nume; filtrele merg în continuare ---------- */
 .is-editorial .work-cat { display: none; }
+
+/* ---------- Cardul „Despre”: sticlă mată puternică, ca în iOS ----------
+   Blurul barei de sus stă acum pe .header::before, nu pe .header. Când părintele are
+   backdrop-filter, blurul cardului din interiorul lui nu vede pagina și textul din spate
+   rămânea lizibil. Așa, cardul încețoșează pagina complet. */
+.header { backdrop-filter: none; -webkit-backdrop-filter: none; }
+.header::before {
+  content: ''; position: absolute; inset: 0; z-index: -1; pointer-events: none;
+  backdrop-filter: saturate(180%) blur(20px); -webkit-backdrop-filter: saturate(180%) blur(20px);
+}
+.profile {
+  background: rgba(255, 255, 255, 0.72);
+  backdrop-filter: saturate(180%) blur(40px); -webkit-backdrop-filter: saturate(180%) blur(40px);
+}
+.profile::before { background: rgba(255, 255, 255, 0.9); }
+/* butonul secundar: link discret sub „Cere ofertă” */
+.profile-story {
+  display: flex; align-items: center; justify-content: center; min-height: 44px; margin-top: 0.25rem;
+  font-size: 0.88rem; font-weight: 500; color: var(--muted); transition: color 0.2s;
+}
+.profile-story:hover { color: var(--text); }
+/* fără backdrop-filter sau cu „Reduce transparency”: card alb plin */
+@supports not ((backdrop-filter: blur(1px)) or (-webkit-backdrop-filter: blur(1px))) {
+  .profile { background: #fff; }
+}
+@media (prefers-reduced-transparency: reduce) {
+  .header::before { backdrop-filter: none; -webkit-backdrop-filter: none; }
+  .profile { background: #fff; backdrop-filter: none; -webkit-backdrop-filter: none; }
+}
