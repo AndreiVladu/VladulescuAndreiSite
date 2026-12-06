@@ -190,8 +190,8 @@ body.menu-open .header { background: #fff; border-bottom-color: transparent; }
 .hero-film.work { border-radius: var(--r-xl); background: var(--tile); }
 .hero-film .work-thumb img { filter: none; }
 .hero-film:hover .work-thumb img, .hero-film:focus-visible .work-thumb img { filter: brightness(1.04); }
-.hero-film figcaption { color: #fff; text-shadow: 0 1px 16px rgba(0, 0, 0, 0.45); }
-.hero-film figcaption strong { font-weight: 600; letter-spacing: -0.02em; }
+.hero-film figcaption, .hero-film .hero-film-cap { color: #fff; text-shadow: 0 1px 16px rgba(0, 0, 0, 0.45); }
+.hero-film figcaption strong, .hero-film .hero-film-cap strong { font-weight: 600; letter-spacing: -0.02em; }
 .hero-film .play-chip { color: #fff; }
 .hero-film .play-chip i { background: #fff; color: #1d1d1f; }
 
