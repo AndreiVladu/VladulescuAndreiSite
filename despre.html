@@ -33,12 +33,12 @@
   <link rel="icon" type="image/png" sizes="96x96" href="favicon-96x96.png">
   <link rel="icon" type="image/png" sizes="192x192" href="favicon-192x192.png">
   <link rel="apple-touch-icon" sizes="180x180" href="apple-touch-icon.png">
-  <link rel="preconnect" href="https://fonts.googleapis.com">
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;1,400;1,500&family=Inter:wght@400;500;600&family=Herr+Von+Muellerhoff&display=swap" rel="stylesheet">
+  <link rel="preload" href="/fonts/inter-latin.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="preload" href="/fonts/inter-romana.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="/fonts.css?v=20261206a">
   <link rel="stylesheet" href="style.css?v=20261129a">
   <link rel="stylesheet" href="clean.css?v=20261205m">
-  <link rel="preload" as="image" href="/img/despre-andrei.webp" fetchpriority="high">
+  <link rel="preload" as="image" href="/img/despre-andrei.webp" imagesrcset="/img/despre-andrei-1200.webp 1200w, /img/despre-andrei.webp 2400w" imagesizes="(max-width: 1440px) 100vw, 1440px" fetchpriority="high">
   <script type="application/ld+json">{"@context": "https://schema.org", "@type": "ProfilePage", "url": "https://andreivladulescu.ro/despre", "name": "Despre Andrei Vlădulescu", "inLanguage": "ro-RO", "isPartOf": {"@id": "https://andreivladulescu.ro/#website"}, "mainEntity": {"@type": "Person", "@id": "https://andreivladulescu.ro/#andrei", "name": "Andrei Vlădulescu", "alternateName": ["Andrei Vladulescu", "Vladulescu Andrei", "Vlădulescu Andrei", "Andrei-Cristian Vlădulescu", "Vladulescu Andrei-Cristian"], "givenName": "Andrei", "familyName": "Vlădulescu", "jobTitle": "Videograf de nuntă", "url": "https://andreivladulescu.ro/", "image": {"@type": "ImageObject", "url": "https://andreivladulescu.ro/img/andrei-vladulescu.jpg", "contentUrl": "https://andreivladulescu.ro/img/andrei-vladulescu.jpg", "width": 640, "height": 640, "caption": "Andrei Vlădulescu, videograf de nuntă din Târgu-Jiu"}, "email": "vladulescuandrei6@gmail.com", "telephone": "+40762309113", "address": {"@type": "PostalAddress", "addressLocality": "Târgu-Jiu", "addressRegion": "Gorj", "addressCountry": "RO"}, "sameAs": ["https://www.instagram.com/andreivladulescu.ro/", "https://www.instagram.com/andrei.vladulescu/", "https://www.facebook.com/vladulescu.andrei.52", "https://www.youtube.com/@vladulescuandrei4367", "https://www.fotografi-cameramani.ro/vladulescu-andrei-cristian_8630"], "additionalName": "Cristian", "description": "Andrei Vlădulescu este videograf de nuntă din Târgu-Jiu, județul Gorj. Filmează nunți, cununii, botezuri și majorate în Gorj și în toată România.", "knowsAbout": ["Videografie de nuntă", "Filmare evenimente", "Montaj video", "Filmare cu drona"], "homeLocation": {"@type": "Place", "name": "Târgu-Jiu, Gorj, România"}, "nationality": {"@type": "Country", "name": "România"}, "worksFor": [{"@id": "https://andreivladulescu.ro/#business"}, {"@type": "Organization", "name": "AlphaLens", "url": "https://alphalens.ro/"}]}}</script>
 </head>
 <body>
@@ -104,7 +104,7 @@
   <main id="main">
     <section class="wrap">
       <div class="card about-hero">
-        <img src="/img/despre-andrei.webp" width="2400" height="1600" alt="Andrei Vlădulescu" fetchpriority="high" decoding="async">
+        <img src="/img/despre-andrei.webp" srcset="/img/despre-andrei-1200.webp 1200w, /img/despre-andrei.webp 2400w" sizes="(max-width: 1440px) 100vw, 1440px" width="2400" height="1600" alt="Andrei Vlădulescu" fetchpriority="high" decoding="async">
         <div class="inner">
           <span class="pill-label fade-in"><span class="dot"></span>Videograf de nuntă</span>
           <h1 class="h-hero" style="margin-top:1rem"><span class="line"><span>Povestea mea</span></span></h1>
