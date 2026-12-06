@@ -915,9 +915,9 @@ h1, h2, h3, h4 { font-weight: 500; line-height: 1.05; letter-spacing: -0.005em; 
 .hero-film .work-thumb { position: absolute; inset: 0; aspect-ratio: auto; border-radius: 0; transform: none; }
 .hero-film .work-thumb img { filter: brightness(0.8); transition: filter 0.6s, transform 0.8s var(--ease); }
 .hero-film:hover .work-thumb img, .hero-film:focus-visible .work-thumb img { filter: brightness(0.95); }
-.hero-film figcaption { position: absolute; left: clamp(1rem, 3vw, 2rem); right: clamp(1rem, 3vw, 2rem); bottom: clamp(0.9rem, 2.5vw, 1.6rem);
+.hero-film figcaption, .hero-film .hero-film-cap { position: absolute; left: clamp(1rem, 3vw, 2rem); right: clamp(1rem, 3vw, 2rem); bottom: clamp(0.9rem, 2.5vw, 1.6rem);
   display: flex; justify-content: space-between; align-items: flex-end; gap: 1rem; color: #f1ede6; font-size: 0.95rem; text-shadow: 0 1px 12px rgba(0,0,0,0.6); }
-.hero-film figcaption strong { display: block; font-family: var(--font-display); font-weight: 500; font-size: clamp(1.3rem, 2.6vw, 1.9rem); line-height: 1.1; }
+.hero-film figcaption strong, .hero-film .hero-film-cap strong { display: block; font-family: var(--font-display); font-weight: 500; font-size: clamp(1.3rem, 2.6vw, 1.9rem); line-height: 1.1; }
 .hero-film .play-chip i { width: 44px; height: 44px; }
 @media (max-width: 640px) { .hero-film.work { aspect-ratio: 4 / 3; } }
 
@@ -935,7 +935,7 @@ h1, h2, h3, h4 { font-weight: 500; line-height: 1.05; letter-spacing: -0.005em; 
 h1, h2, h3, h4, .quote { font-variant-numeric: lining-nums; }
 .hero-film .play-chip { white-space: nowrap; }
 @media (max-width: 640px) {
-  .hero-film figcaption { font-size: 0.85rem; }
+  .hero-film figcaption, .hero-film .hero-film-cap { font-size: 0.85rem; }
   .hero-film .play-chip { font-size: 0; gap: 0; }
 }
 
