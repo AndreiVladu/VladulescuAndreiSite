@@ -71,14 +71,6 @@
       <video:description>Filmul de majorat al Dariei, filmat în Târgu-Jiu, Gorj. Optsprezece ani se fac o singură dată, așa că am urmărit atât petrecerea, cât și momentele cu</video:description>
       <video:player_loc>https://player.mediadelivery.net/embed/595311/ac27939c-89fb-4fa5-ba59-d1e46f921491</video:player_loc>
     </video:video></url>
-  <url><loc>https://andreivladulescu.ro/promo-mihai-piscuri-gorj</loc>
-    <image:image><image:loc>https://poze.b-cdn.net/promo/mihai/coperta.webp</image:loc></image:image>
-    <video:video>
-      <video:thumbnail_loc>https://poze.b-cdn.net/promo/mihai/coperta.webp</video:thumbnail_loc>
-      <video:title>Clip promovare Mihai, Piscuri, Gorj | Videograf Andrei Vladulescu</video:title>
-      <video:description>Clip de promovare pentru Mihai, filmat în Piscuri, Gorj.</video:description>
-      <video:player_loc>https://player.mediadelivery.net/embed/595311/61f94c81-6e53-4058-9e75-ce4fabf3aa2a</video:player_loc>
-    </video:video></url>
   <url><loc>https://andreivladulescu.ro/majorat-lorena-matasari-gorj</loc>
     <image:image><image:loc>https://poze.b-cdn.net/majorate/lorena/coperta.webp</image:loc></image:image>
     <video:video>
@@ -110,13 +102,5 @@
       <video:title>Majorat Necta, Jupânești, Gorj | Videograf Andrei Vladulescu</video:title>
       <video:description>Filmul de majorat al Nectei, filmat în Jupânești, Gorj. Optsprezece ani se fac o singură dată, așa că am urmărit atât petrecerea, cât și momentele cu</video:description>
       <video:player_loc>https://player.mediadelivery.net/embed/595311/497d8d4b-3871-4155-812e-7901f4df7198</video:player_loc>
-    </video:video></url>
-  <url><loc>https://andreivladulescu.ro/promo-edi-runcu-gorj</loc>
-    <image:image><image:loc>https://poze.b-cdn.net/promo/edi/coperta.webp</image:loc></image:image>
-    <video:video>
-      <video:thumbnail_loc>https://poze.b-cdn.net/promo/edi/coperta.webp</video:thumbnail_loc>
-      <video:title>Clip promovare Edi, Runcu, Gorj | Videograf Andrei Vladulescu</video:title>
-      <video:description>Clip de promovare pentru Edi, filmat în Runcu, Gorj.</video:description>
-      <video:player_loc>https://player.mediadelivery.net/embed/595311/df571041-fa7d-4123-9ac9-88890b820f92</video:player_loc>
     </video:video></url>
 </urlset>
