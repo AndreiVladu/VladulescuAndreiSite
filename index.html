@@ -33,9 +33,9 @@
   <link rel="icon" type="image/png" sizes="96x96" href="favicon-96x96.png">
   <link rel="icon" type="image/png" sizes="192x192" href="favicon-192x192.png">
   <link rel="apple-touch-icon" sizes="180x180" href="apple-touch-icon.png">
-  <link rel="preconnect" href="https://fonts.googleapis.com">
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;1,400;1,500&family=Inter:wght@400;500;600&family=Herr+Von+Muellerhoff&display=swap" rel="stylesheet">
+  <link rel="preload" href="/fonts/inter-latin.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="preload" href="/fonts/inter-romana.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="/fonts.css?v=20261206a">
   <link rel="stylesheet" href="style.css?v=20261129a">
   <link rel="stylesheet" href="clean.css?v=20261205m">
   <script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "WebSite", "@id": "https://andreivladulescu.ro/#website", "name": "Andrei Vlădulescu", "alternateName": ["Andrei Vladulescu", "Vladulescu Andrei", "Vlădulescu Andrei"], "url": "https://andreivladulescu.ro/", "inLanguage": "ro-RO", "publisher": {"@id": "https://andreivladulescu.ro/#andrei"}}, {"@type": "Person", "@id": "https://andreivladulescu.ro/#andrei", "name": "Andrei Vlădulescu", "alternateName": ["Andrei Vladulescu", "Vladulescu Andrei", "Vlădulescu Andrei", "Andrei-Cristian Vlădulescu", "Vladulescu Andrei-Cristian"], "givenName": "Andrei", "familyName": "Vlădulescu", "jobTitle": "Videograf de nuntă", "url": "https://andreivladulescu.ro/", "image": {"@type": "ImageObject", "url": "https://andreivladulescu.ro/img/andrei-vladulescu.jpg", "contentUrl": "https://andreivladulescu.ro/img/andrei-vladulescu.jpg", "width": 640, "height": 640, "caption": "Andrei Vlădulescu, videograf de nuntă din Târgu-Jiu"}, "email": "vladulescuandrei6@gmail.com", "telephone": "+40762309113", "address": {"@type": "PostalAddress", "addressLocality": "Târgu-Jiu", "addressRegion": "Gorj", "addressCountry": "RO"}, "sameAs": ["https://www.instagram.com/andreivladulescu.ro/", "https://www.instagram.com/andrei.vladulescu/", "https://www.facebook.com/vladulescu.andrei.52", "https://www.youtube.com/@vladulescuandrei4367", "https://www.fotografi-cameramani.ro/vladulescu-andrei-cristian_8630"], "additionalName": "Cristian", "description": "Andrei Vlădulescu este videograf de nuntă din Târgu-Jiu, județul Gorj. Filmează nunți, cununii, botezuri și majorate în Gorj și în toată România.", "knowsAbout": ["Videografie de nuntă", "Filmare evenimente", "Montaj video", "Filmare cu drona"], "homeLocation": {"@type": "Place", "name": "Târgu-Jiu, Gorj, România"}, "nationality": {"@type": "Country", "name": "România"}, "worksFor": [{"@id": "https://andreivladulescu.ro/#business"}, {"@type": "Organization", "name": "AlphaLens", "url": "https://alphalens.ro/"}]}, {"@type": "ProfessionalService", "@id": "https://andreivladulescu.ro/#business", "name": "Andrei Vlădulescu, videograf de nuntă", "url": "https://andreivladulescu.ro/", "image": "https://andreivladulescu.ro/img/og-flavia.jpg", "telephone": "+40762309113", "email": "vladulescuandrei6@gmail.com", "address": {"@type": "PostalAddress", "addressLocality": "Târgu-Jiu", "addressRegion": "Gorj", "addressCountry": "RO"}, "areaServed": "România", "founder": {"@id": "https://andreivladulescu.ro/#andrei"}, "sameAs": ["https://www.instagram.com/andreivladulescu.ro/", "https://www.instagram.com/andrei.vladulescu/", "https://www.facebook.com/vladulescu.andrei.52", "https://www.youtube.com/@vladulescuandrei4367"]}]}</script>
@@ -124,7 +124,7 @@
             <a href="/portofoliu" class="btn">Vezi lucrările</a>
           </div>
           <figure class="work hero-film fade-in" data-video="https://player.mediadelivery.net/embed/595311/b039636b-7abe-4d1f-85ef-eb58d41993f2?autoplay=true&loop=false&muted=false&preload=true&responsive=true" tabindex="0" role="button" aria-label="Pornește filmul Flavia &amp; Robert">
-            <div class="work-thumb"><img src="https://poze.b-cdn.net/nunti/flavia-robert/coperta.webp" width="1600" height="900" alt="Flavia în dimineața nunții, cadru din film" fetchpriority="high" decoding="async"></div>
+            <div class="work-thumb"><img src="https://poze.b-cdn.net/nunti/flavia-robert/coperta.webp" srcset="/img/flavia-robert-960.webp 960w, /img/flavia-robert-1280.webp 1280w, https://poze.b-cdn.net/nunti/flavia-robert/coperta.webp 1920w" sizes="(max-width: 1440px) 100vw, 1440px" width="1600" height="900" alt="Flavia în dimineața nunții, cadru din film" fetchpriority="high" decoding="async"></div>
             <figcaption><span><strong>Flavia &amp; Robert</strong></span><span class="play-chip"><i><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M7 4v16l13-8z"/></svg></i>Vezi filmul</span></figcaption>
           </figure>
         </div>
@@ -136,7 +136,7 @@
       <div class="works">
         <article class="card work" data-category="nunta" data-video="https://player.mediadelivery.net/embed/595311/eaca1667-a319-4399-a485-96a73263151f?autoplay=true&loop=false&muted=false&preload=true&responsive=true" tabindex="0" role="button" aria-label="Vezi filmul Denisa &amp; Edward" data-reveal style="--d:0">
           <div class="work-head"><div><h3 class="work-title">Denisa &amp; Edward</h3><p class="work-cat">Nuntă</p></div></div>
-          <div class="work-thumb"><img src="https://poze.b-cdn.net/Andrei/denisa-edward-coperta.webp" width="1920" height="817" alt="Denisa și Edward, film de nuntă, Becheru, Gorj" loading="lazy" decoding="async"></div>
+          <div class="work-thumb"><img src="https://poze.b-cdn.net/Andrei/denisa-edward-coperta.webp" srcset="/img/denisa-edward-960.webp 960w, /img/denisa-edward-1280.webp 1280w, https://poze.b-cdn.net/Andrei/denisa-edward-coperta.webp 1920w" sizes="(max-width: 980px) 100vw, 50vw" width="1920" height="817" alt="Denisa și Edward, film de nuntă, Becheru, Gorj" loading="lazy" decoding="async"></div>
           <div class="work-foot"><span>Becheru - Gorj</span><span class="play-chip"><i><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M7 4v16l13-8z"/></svg></i>Play</span></div>
         </article>
         <article class="card work" data-category="nunta" data-video="https://player.mediadelivery.net/embed/595311/1667f56e-c82f-4b13-a9bd-ab68572c73a7?autoplay=true&loop=false&muted=false&preload=true&responsive=true" tabindex="0" role="button" aria-label="Vezi filmul Cristina &amp; Adrian" data-reveal style="--d:1">
@@ -176,7 +176,7 @@
     <!-- Cadru pe toată lățimea, fără card -->
     <section class="wrap">
       <figure class="frame-band" data-reveal>
-        <img src="https://poze.b-cdn.net/majorate/daria/coperta.webp" width="1920" height="817" alt="Daria în contralumină pe pod, cadru din filmul de majorat, Târgu-Jiu" loading="lazy" decoding="async">
+        <img src="https://poze.b-cdn.net/majorate/daria/coperta.webp" srcset="/img/daria-960.webp 960w, /img/daria-1280.webp 1280w, https://poze.b-cdn.net/majorate/daria/coperta.webp 1920w" sizes="(max-width: 1440px) 100vw, 1440px" width="1920" height="817" alt="Daria în contralumină pe pod, cadru din filmul de majorat, Târgu-Jiu" loading="lazy" decoding="async">
         <figcaption><span>Daria</span><a href="/majorat-daria-targu-jiu">Vezi filmul</a></figcaption>
       </figure>
     </section>
@@ -201,8 +201,8 @@
     <section class="wrap">
       <div class="card grade-card">
         <div class="ba" data-ba role="slider" tabindex="0" aria-label="Compară cadrul LOG cu cel după color grading" aria-valuemin="0" aria-valuemax="100" aria-valuenow="50" aria-valuetext="50% LOG">
-          <img class="ba-img" src="https://poze.b-cdn.net/color-grading/inainte-dupa.webp" alt="Cadru dintr-un film, după color grading" loading="lazy" decoding="async" draggable="false">
-          <div class="ba-log" aria-hidden="true"><img class="ba-img" src="https://poze.b-cdn.net/color-grading/inainte-dupa.webp" alt="" loading="lazy" decoding="async" draggable="false"></div>
+          <img class="ba-img" src="https://poze.b-cdn.net/color-grading/inainte-dupa.webp" srcset="/img/inainte-dupa-1440.webp 1440w, https://poze.b-cdn.net/color-grading/inainte-dupa.webp 2560w" sizes="(max-width: 980px) 100vw, 50vw" alt="Cadru dintr-un film, după color grading" loading="lazy" decoding="async" draggable="false">
+          <div class="ba-log" aria-hidden="true"><img class="ba-img" src="https://poze.b-cdn.net/color-grading/inainte-dupa.webp" srcset="/img/inainte-dupa-1440.webp 1440w, https://poze.b-cdn.net/color-grading/inainte-dupa.webp 2560w" sizes="(max-width: 980px) 100vw, 50vw" alt="" loading="lazy" decoding="async" draggable="false"></div>
           <span class="ba-tag ba-tag-l" aria-hidden="true">LOG</span>
           <span class="ba-tag ba-tag-r" aria-hidden="true">Color grading</span>
           <span class="ba-line" aria-hidden="true"><span class="ba-knob"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M9 6l-6 6 6 6zM15 6l6 6-6 6z"/></svg></span></span>
